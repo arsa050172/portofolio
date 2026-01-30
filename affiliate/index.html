@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate | Rekomendasi</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #1e90ff, #4facfe);
+            color: white;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: white;
+            background: #1e90ff;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e90ff;
+            color: white;
+        }
+
+        .home-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .home-btn:hover {
+            background: #27ae60;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="home-btn">Home</a>
+<header>
+    <h1>Rekomendasi Pilihan</h1>
+    <p>Beberapa produk dan tools yang saya nilai bermanfaat</p>
+</header>
+
+<section>
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">🌶️</div>
+            <h3>Ebook Cabai</h3>
+            <p>Panduan budidaya cabai yang praktis dan terarah.</p>
+            <a href="../ebook_cabai/index.html" target="_blank"> Lihat</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">☕</div>
+            <h3>Ebook Kopi</h3>
+            <p>Belajar kopi dari hulu ke hilir secara sistematis.</p>
+            <a href="../ebook_kopi/">Lihat</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>Tools AI</h3>
+            <p>Tools AI pilihan untuk produktivitas dan bisnis.</p>
+            <a href="../tools_ai/">Lihat</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Course Online</h3>
+            <p>Kursus online untuk upgrade skill digital.</p>
+            <a href="../course_online/">Lihat</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Asrat Channel
+</footer>
+
+</body>
+</html>
